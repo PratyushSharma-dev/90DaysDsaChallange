@@ -56,4 +56,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/Pratyushsharma101/90DaysDsaChallange/tree/master/0088-merge-sorted-array) |
+## Math
+|  |
+| ------- |
+| [0507-perfect-number](https://github.com/Pratyushsharma101/90DaysDsaChallange/tree/master/0507-perfect-number) |
 <!---LeetCode Topics End-->
